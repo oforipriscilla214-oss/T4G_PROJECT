@@ -1,0 +1,595 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Products | Alaha Fashion Deals</title>
+    <link rel="stylesheet" href="src/style.css" />
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css" />
+</head>
+
+<body>
+    <header class="site-header">
+        <nav class="navbar" aria-label="Primary Navigation">
+            <a href="index.html" class="logo" aria-label="Alaha Fashion Deals home">
+                <span class="logo-mark">A</span>
+                <span>Alaha Fashion Deals</span>
+            </a>
+
+            <ul class="nav-links">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="about.html">About</a></li>
+                <li><a href="products.html" class="active">Products</a></li>
+                <li><a href="login.html">Login</a></li>
+                <li><a href="signup.html">Sign Up</a></li>
+                <li><a href="contact.html">Contact</a></li>
+                <li>
+                    <a href="cart.html" class="cart-link">
+                        <i class="fa-solid fa-bag-shopping"></i>
+                        <span>Cart</span>
+                    </a>
+                </li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <!-- Hero Banner -->
+        <section class="products-hero" aria-labelledby="products-hero-title">
+            <div class="products-hero-content">
+                <p class="eyebrow">New Season Collection</p>
+                <h1 id="products-hero-title">Discover the Latest Fashion Trends</h1>
+                <p>
+                    Shop elegant staples, statement accessories, and standout essentials curated for modern living.
+                </p>
+                <a href="#catalog" class="btn btn-primary">Shop New Arrivals</a>
+            </div>
+        </section>
+
+        <!-- Categories -->
+        <section class="categories-section" aria-label="Product categories">
+            <div class="filter-group">
+                <button class="filter-chip active">All Products</button>
+                <button class="filter-chip">Women's Wear</button>
+                <button class="filter-chip">Kids' Wear</button>
+                <button class="filter-chip">Shoes</button>
+                <button class="filter-chip">Handbags</button>
+                <button class="filter-chip">Accessories</button>
+            </div>
+        </section>
+
+        <!-- Product Grid -->
+        <section id="catalog" aria-labelledby="catalog-title">
+            <div class="section-heading">
+                <p class="eyebrow">Featured Collection</p>
+                <h2 id="catalog-title">Shop Our Curated Products</h2>
+            </div>
+
+            <div class="product-catalog-grid">
+                <article class="product-card product-card-compact">
+                    <div class="badge new">New</div>
+                    <button class="icon-btn" aria-label="Add to wishlist"><i class="fa-regular fa-heart"></i></button>
+                    <button class="icon-btn view-btn" aria-label="Quick view"><i class="fa-regular fa-eye"></i></button>
+                    <img src="https://images.unsplash.com/photo-1496747611176-843222e1e57c?auto=format&fit=crop&w=800&q=80"
+                        alt="Floral Maxi Dress" />
+                    <div class="product-info">
+                        <p class="product-category">Women's Wear</p>
+                        <h3>Floral Maxi Dress</h3>
+                        <p>Soft flowy fabric with vibrant floral detail.</p>
+                        <div class="rating"><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i
+                                class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i
+                                class="fa-regular fa-star"></i></div>
+                        <div class="price-row">
+                            <span class="price">$98</span>
+                            <span class="stock in-stock">In Stock</span>
+                        </div>
+                        <a href="#" class="btn btn-primary">Add to Cart</a>
+                    </div>
+                </article>
+
+                <article class="product-card product-card-compact">
+                    <div class="badge sale">Sale</div>
+                    <button class="icon-btn" aria-label="Add to wishlist"><i class="fa-regular fa-heart"></i></button>
+                    <button class="icon-btn view-btn" aria-label="Quick view"><i class="fa-regular fa-eye"></i></button>
+                    <img src="https://images.unsplash.com/photo-1515886657613-9f3515b0c78f?auto=format&fit=crop&w=800&q=80"
+                        alt="Elegant Evening Gown" />
+                    <div class="product-info">
+                        <p class="product-category">Women's Wear</p>
+                        <h3>Elegant Evening Gown</h3>
+                        <p>Luxurious drape for special occasions and events.</p>
+                        <div class="rating"><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i
+                                class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i
+                                class="fa-solid fa-star"></i></div>
+                        <div class="price-row">
+                            <span class="price old-price">$140</span>
+                            <span class="price">$112</span>
+                            <span class="stock in-stock">In Stock</span>
+                        </div>
+                        <a href="#" class="btn btn-primary">Add to Cart</a>
+                    </div>
+                </article>
+
+                <article class="product-card product-card-compact">
+                    <button class="icon-btn" aria-label="Add to wishlist"><i class="fa-regular fa-heart"></i></button>
+                    <button class="icon-btn view-btn" aria-label="Quick view"><i class="fa-regular fa-eye"></i></button>
+                    <img src="https://images.unsplash.com/photo-1521572267360-ee0c2909d518?auto=format&fit=crop&w=800&q=80"
+                        alt="Casual Denim Jacket" />
+                    <div class="product-info">
+                        <p class="product-category">Women's Wear</p>
+                        <h3>Casual Denim Jacket</h3>
+                        <p>Classic denim layer with a relaxed modern fit.</p>
+                        <div class="rating"><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i
+                                class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i
+                                class="fa-regular fa-star"></i></div>
+                        <div class="price-row">
+                            <span class="price">$76</span>
+                            <span class="stock in-stock">In Stock</span>
+                        </div>
+                        <a href="#" class="btn btn-primary">Add to Cart</a>
+                    </div>
+                </article>
+
+                <article class="product-card product-card-compact">
+                    <div class="badge new">New</div>
+                    <button class="icon-btn" aria-label="Add to wishlist"><i class="fa-regular fa-heart"></i></button>
+                    <button class="icon-btn view-btn" aria-label="Quick view"><i class="fa-regular fa-eye"></i></button>
+                    <img src="https://images.unsplash.com/photo-1483985988355-763728e1935b?auto=format&fit=crop&w=800&q=80"
+                        alt="Women's Blazer" />
+                    <div class="product-info">
+                        <p class="product-category">Women's Wear</p>
+                        <h3>Women's Blazer</h3>
+                        <p>Sharp tailoring with polished structure for workwear.</p>
+                        <div class="rating"><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i
+                                class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i
+                                class="fa-solid fa-star"></i></div>
+                        <div class="price-row">
+                            <span class="price">$114</span>
+                            <span class="stock in-stock">In Stock</span>
+                        </div>
+                        <a href="#" class="btn btn-primary">Add to Cart</a>
+                    </div>
+                </article>
+
+                <article class="product-card product-card-compact">
+                    <button class="icon-btn" aria-label="Add to wishlist"><i class="fa-regular fa-heart"></i></button>
+                    <button class="icon-btn view-btn" aria-label="Quick view"><i class="fa-regular fa-eye"></i></button>
+                    <img src="https://images.unsplash.com/photo-1542291026-7eec264c27ff?auto=format&fit=crop&w=800&q=80"
+                        alt="Designer Handbag" />
+                    <div class="product-info">
+                        <p class="product-category">Handbags</p>
+                        <h3>Designer Handbag</h3>
+                        <p>Elevated style with spacious compartments and luxe finish.</p>
+                        <div class="rating"><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i
+                                class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i
+                                class="fa-regular fa-star"></i></div>
+                        <div class="price-row">
+                            <span class="price">$132</span>
+                            <span class="stock in-stock">In Stock</span>
+                        </div>
+                        <a href="#" class="btn btn-primary">Add to Cart</a>
+                    </div>
+                </article>
+
+                <article class="product-card product-card-compact">
+                    <div class="badge sale">Sale</div>
+                    <button class="icon-btn" aria-label="Add to wishlist"><i class="fa-regular fa-heart"></i></button>
+                    <button class="icon-btn view-btn" aria-label="Quick view"><i class="fa-regular fa-eye"></i></button>
+                    <img src="https://images.unsplash.com/photo-1594223274512-ad4803739b7c?auto=format&fit=crop&w=800&q=80"
+                        alt="Leather Shoulder Bag" />
+                    <div class="product-info">
+                        <p class="product-category">Handbags</p>
+                        <h3>Leather Shoulder Bag</h3>
+                        <p>Crafted leather piece designed for all-day carry.</p>
+                        <div class="rating"><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i
+                                class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i
+                                class="fa-solid fa-star"></i></div>
+                        <div class="price-row">
+                            <span class="price old-price">$95</span>
+                            <span class="price">$82</span>
+                            <span class="stock in-stock">In Stock</span>
+                        </div>
+                        <a href="#" class="btn btn-primary">Add to Cart</a>
+                    </div>
+                </article>
+
+                <article class="product-card product-card-compact">
+                    <div class="badge new">New</div>
+                    <button class="icon-btn" aria-label="Add to wishlist"><i class="fa-regular fa-heart"></i></button>
+                    <button class="icon-btn view-btn" aria-label="Quick view"><i class="fa-regular fa-eye"></i></button>
+                    <img src="https://images.unsplash.com/photo-1542291026-7eec264c27ff?auto=format&fit=crop&w=800&q=80"
+                        alt="White Sneakers" />
+                    <div class="product-info">
+                        <p class="product-category">Shoes</p>
+                        <h3>White Sneakers</h3>
+                        <p>Clean athletic style with lightweight comfort.</p>
+                        <div class="rating"><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i
+                                class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i
+                                class="fa-regular fa-star"></i></div>
+                        <div class="price-row">
+                            <span class="price">$68</span>
+                            <span class="stock in-stock">In Stock</span>
+                        </div>
+                        <a href="#" class="btn btn-primary">Add to Cart</a>
+                    </div>
+                </article>
+
+                <article class="product-card product-card-compact">
+                    <button class="icon-btn" aria-label="Add to wishlist"><i class="fa-regular fa-heart"></i></button>
+                    <button class="icon-btn view-btn" aria-label="Quick view"><i class="fa-regular fa-eye"></i></button>
+                    <img src="https://images.unsplash.com/photo-1543163521-1bf539c55dd2?auto=format&fit=crop&w=800&q=80"
+                        alt="High Heel Sandals" />
+                    <div class="product-info">
+                        <p class="product-category">Shoes</p>
+                        <h3>High Heel Sandals</h3>
+                        <p>Elegant heels with a sculpted silhouette for evenings out.</p>
+                        <div class="rating"><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i
+                                class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i
+                                class="fa-solid fa-star"></i></div>
+                        <div class="price-row">
+                            <span class="price">$86</span>
+                            <span class="stock in-stock">In Stock</span>
+                        </div>
+                        <a href="#" class="btn btn-primary">Add to Cart</a>
+                    </div>
+                </article>
+
+                <article class="product-card product-card-compact">
+                    <div class="badge new">New</div>
+                    <button class="icon-btn" aria-label="Add to wishlist"><i class="fa-regular fa-heart"></i></button>
+                    <button class="icon-btn view-btn" aria-label="Quick view"><i class="fa-regular fa-eye"></i></button>
+                    <img src="https://images.unsplash.com/photo-1524504388940-b1c1722653e1?auto=format&fit=crop&w=800&q=80"
+                        alt="Kids' Party Dress" />
+                    <div class="product-info">
+                        <p class="product-category">Kids' Wear</p>
+                        <h3>Kids' Party Dress</h3>
+                        <p>Playful charm with a soft satin finish for celebrations.</p>
+                        <div class="rating"><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i
+                                class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i
+                                class="fa-regular fa-star"></i></div>
+                        <div class="price-row">
+                            <span class="price">$54</span>
+                            <span class="stock in-stock">In Stock</span>
+                        </div>
+                        <a href="#" class="btn btn-primary">Add to Cart</a>
+                    </div>
+                </article>
+
+                <article class="product-card product-card-compact">
+                    <button class="icon-btn" aria-label="Add to wishlist"><i class="fa-regular fa-heart"></i></button>
+                    <button class="icon-btn view-btn" aria-label="Quick view"><i class="fa-regular fa-eye"></i></button>
+                    <img src="https://images.unsplash.com/photo-1519345182560-3f2917c472ef?auto=format&fit=crop&w=800&q=80"
+                        alt="Boys' Casual Outfit" />
+                    <div class="product-info">
+                        <p class="product-category">Kids' Wear</p>
+                        <h3>Boys' Casual Outfit</h3>
+                        <p>Comfort-first style with a clean, everyday silhouette.</p>
+                        <div class="rating"><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i
+                                class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i
+                                class="fa-regular fa-star"></i></div>
+                        <div class="price-row">
+                            <span class="price">$49</span>
+                            <span class="stock low-stock">Low Stock</span>
+                        </div>
+                        <a href="#" class="btn btn-primary">Add to Cart</a>
+                    </div>
+                </article>
+
+                <article class="product-card product-card-compact">
+                    <div class="badge sale">Sale</div>
+                    <button class="icon-btn" aria-label="Add to wishlist"><i class="fa-regular fa-heart"></i></button>
+                    <button class="icon-btn view-btn" aria-label="Quick view"><i class="fa-regular fa-eye"></i></button>
+                    <img src="https://images.unsplash.com/photo-1512436991641-6745cdb1723f?auto=format&fit=crop&w=800&q=80"
+                        alt="Girls' Summer Dress" />
+                    <div class="product-info">
+                        <p class="product-category">Kids' Wear</p>
+                        <h3>Girls' Summer Dress</h3>
+                        <p>Bright color and breezy comfort for sunlit days.</p>
+                        <div class="rating"><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i
+                                class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i
+                                class="fa-solid fa-star"></i></div>
+                        <div class="price-row">
+                            <span class="price old-price">$60</span>
+                            <span class="price">$46</span>
+                            <span class="stock in-stock">In Stock</span>
+                        </div>
+                        <a href="#" class="btn btn-primary">Add to Cart</a>
+                    </div>
+                </article>
+
+                <article class="product-card product-card-compact">
+                    <button class="icon-btn" aria-label="Add to wishlist"><i class="fa-regular fa-heart"></i></button>
+                    <button class="icon-btn view-btn" aria-label="Quick view"><i class="fa-regular fa-eye"></i></button>
+                    <img src="https://images.unsplash.com/photo-1515886657613-9f3515b0c78f?auto=format&fit=crop&w=800&q=80"
+                        alt="Women's Jeans" />
+                    <div class="product-info">
+                        <p class="product-category">Women's Wear</p>
+                        <h3>Women's Jeans</h3>
+                        <p>Vintage-inspired denim with a soft structured fit.</p>
+                        <div class="rating"><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i
+                                class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i
+                                class="fa-regular fa-star"></i></div>
+                        <div class="price-row">
+                            <span class="price">$72</span>
+                            <span class="stock in-stock">In Stock</span>
+                        </div>
+                        <a href="#" class="btn btn-primary">Add to Cart</a>
+                    </div>
+                </article>
+
+                <article class="product-card product-card-compact">
+                    <button class="icon-btn" aria-label="Add to wishlist"><i class="fa-regular fa-heart"></i></button>
+                    <button class="icon-btn view-btn" aria-label="Quick view"><i class="fa-regular fa-eye"></i></button>
+                    <img src="https://images.unsplash.com/photo-1521572267360-ee0c2909d518?auto=format&fit=crop&w=800&q=80"
+                        alt="Graphic T-Shirt" />
+                    <div class="product-info">
+                        <p class="product-category">Women's Wear</p>
+                        <h3>Graphic T-Shirt</h3>
+                        <p>Easy layering statement tee with bold graphics.</p>
+                        <div class="rating"><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i
+                                class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i
+                                class="fa-regular fa-star"></i></div>
+                        <div class="price-row">
+                            <span class="price">$36</span>
+                            <span class="stock in-stock">In Stock</span>
+                        </div>
+                        <a href="#" class="btn btn-primary">Add to Cart</a>
+                    </div>
+                </article>
+
+                <article class="product-card product-card-compact">
+                    <div class="badge new">New</div>
+                    <button class="icon-btn" aria-label="Add to wishlist"><i class="fa-regular fa-heart"></i></button>
+                    <button class="icon-btn view-btn" aria-label="Quick view"><i class="fa-regular fa-eye"></i></button>
+                    <img src="https://images.unsplash.com/photo-1517841905240-472988babdf9?auto=format&fit=crop&w=800&q=80"
+                        alt="Fashion Sunglasses" />
+                    <div class="product-info">
+                        <p class="product-category">Accessories</p>
+                        <h3>Fashion Sunglasses</h3>
+                        <p>Statement frames for sun-ready outfits.</p>
+                        <div class="rating"><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i
+                                class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i
+                                class="fa-solid fa-star"></i></div>
+                        <div class="price-row">
+                            <span class="price">$44</span>
+                            <span class="stock in-stock">In Stock</span>
+                        </div>
+                        <a href="#" class="btn btn-primary">Add to Cart</a>
+                    </div>
+                </article>
+
+                <article class="product-card product-card-compact">
+                    <button class="icon-btn" aria-label="Add to wishlist"><i class="fa-regular fa-heart"></i></button>
+                    <button class="icon-btn view-btn" aria-label="Quick view"><i class="fa-regular fa-eye"></i></button>
+                    <img src="https://images.unsplash.com/photo-1523170335258-f5ed11844a49?auto=format&fit=crop&w=800&q=80"
+                        alt="Women's Wristwatch" />
+                    <div class="product-info">
+                        <p class="product-category">Accessories</p>
+                        <h3>Women's Wristwatch</h3>
+                        <p>Minimal design with polished metal detailing.</p>
+                        <div class="rating"><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i
+                                class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i
+                                class="fa-regular fa-star"></i></div>
+                        <div class="price-row">
+                            <span class="price">$88</span>
+                            <span class="stock in-stock">In Stock</span>
+                        </div>
+                        <a href="#" class="btn btn-primary">Add to Cart</a>
+                    </div>
+                </article>
+
+                <article class="product-card product-card-compact">
+                    <div class="badge sale">Sale</div>
+                    <button class="icon-btn" aria-label="Add to wishlist"><i class="fa-regular fa-heart"></i></button>
+                    <button class="icon-btn view-btn" aria-label="Quick view"><i class="fa-regular fa-eye"></i></button>
+                    <img src="https://images.unsplash.com/photo-1512436991641-6745cdb1723f?auto=format&fit=crop&w=800&q=80"
+                        alt="Leather Belt" />
+                    <div class="product-info">
+                        <p class="product-category">Accessories</p>
+                        <h3>Leather Belt</h3>
+                        <p>Structured silhouette with polished hardware.</p>
+                        <div class="rating"><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i
+                                class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i
+                                class="fa-solid fa-star"></i></div>
+                        <div class="price-row">
+                            <span class="price old-price">$55</span>
+                            <span class="price">$42</span>
+                            <span class="stock in-stock">In Stock</span>
+                        </div>
+                        <a href="#" class="btn btn-primary">Add to Cart</a>
+                    </div>
+                </article>
+
+                <article class="product-card product-card-compact">
+                    <button class="icon-btn" aria-label="Add to wishlist"><i class="fa-regular fa-heart"></i></button>
+                    <button class="icon-btn view-btn" aria-label="Quick view"><i class="fa-regular fa-eye"></i></button>
+                    <img src="https://images.unsplash.com/photo-1524504388940-b1c1722653e1?auto=format&fit=crop&w=800&q=80"
+                        alt="Silk Scarf" />
+                    <div class="product-info">
+                        <p class="product-category">Accessories</p>
+                        <h3>Silk Scarf</h3>
+                        <p>Lightweight luxury to elevate every outfit.</p>
+                        <div class="rating"><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i
+                                class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i
+                                class="fa-regular fa-star"></i></div>
+                        <div class="price-row">
+                            <span class="price">$38</span>
+                            <span class="stock low-stock">Low Stock</span>
+                        </div>
+                        <a href="#" class="btn btn-primary">Add to Cart</a>
+                    </div>
+                </article>
+
+                <article class="product-card product-card-compact">
+                    <div class="badge new">New</div>
+                    <button class="icon-btn" aria-label="Add to wishlist"><i class="fa-regular fa-heart"></i></button>
+                    <button class="icon-btn view-btn" aria-label="Quick view"><i class="fa-regular fa-eye"></i></button>
+                    <img src="https://images.unsplash.com/photo-1517841905240-472988babdf9?auto=format&fit=crop&w=800&q=80"
+                        alt="Fashion Backpack" />
+                    <div class="product-info">
+                        <p class="product-category">Handbags</p>
+                        <h3>Fashion Backpack</h3>
+                        <p>Modern utility with chic detailing and comfort.</p>
+                        <div class="rating"><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i
+                                class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i
+                                class="fa-solid fa-star"></i></div>
+                        <div class="price-row">
+                            <span class="price">$92</span>
+                            <span class="stock in-stock">In Stock</span>
+                        </div>
+                        <a href="#" class="btn btn-primary">Add to Cart</a>
+                    </div>
+                </article>
+
+                <article class="product-card product-card-compact">
+                    <button class="icon-btn" aria-label="Add to wishlist"><i class="fa-regular fa-heart"></i></button>
+                    <button class="icon-btn view-btn" aria-label="Quick view"><i class="fa-regular fa-eye"></i></button>
+                    <img src="https://images.unsplash.com/photo-1521572267360-ee0c2909d518?auto=format&fit=crop&w=800&q=80"
+                        alt="Women's Hat" />
+                    <div class="product-info">
+                        <p class="product-category">Accessories</p>
+                        <h3>Women's Hat</h3>
+                        <p>Elegant finish that adds instant polish to any look.</p>
+                        <div class="rating"><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i
+                                class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i
+                                class="fa-regular fa-star"></i></div>
+                        <div class="price-row">
+                            <span class="price">$34</span>
+                            <span class="stock in-stock">In Stock</span>
+                        </div>
+                        <a href="#" class="btn btn-primary">Add to Cart</a>
+                    </div>
+                </article>
+
+                <article class="product-card product-card-compact">
+                    <div class="badge sale">Sale</div>
+                    <button class="icon-btn" aria-label="Add to wishlist"><i class="fa-regular fa-heart"></i></button>
+                    <button class="icon-btn view-btn" aria-label="Quick view"><i class="fa-regular fa-eye"></i></button>
+                    <img src="https://images.unsplash.com/photo-1542291026-7eec264c27ff?auto=format&fit=crop&w=800&q=80"
+                        alt="Luxury Tote Bag" />
+                    <div class="product-info">
+                        <p class="product-category">Handbags</p>
+                        <h3>Luxury Tote Bag</h3>
+                        <p>Premium everyday tote with an elevated, structured shape.</p>
+                        <div class="rating"><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i
+                                class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i
+                                class="fa-solid fa-star"></i></div>
+                        <div class="price-row">
+                            <span class="price old-price">$125</span>
+                            <span class="price">$100</span>
+                            <span class="stock in-stock">In Stock</span>
+                        </div>
+                        <a href="#" class="btn btn-primary">Add to Cart</a>
+                    </div>
+                </article>
+            </div>
+        </section>
+
+        <!-- Promo Banner -->
+        <section class="promo-banner" aria-label="Promotional banner">
+            <div>
+                <p class="eyebrow">Limited Time Offer</p>
+                <h2>Up to 50% Off Selected Items</h2>
+                <p>Refresh your wardrobe with stylish essentials that feel effortless and elevated.</p>
+            </div>
+            <a href="products.html" class="btn btn-primary">Shop Now</a>
+        </section>
+
+        <!-- Customer Benefits -->
+        <section aria-labelledby="benefits-title">
+            <div class="section-heading">
+                <p class="eyebrow">Why Shop With Us</p>
+                <h2 id="benefits-title">Customer Benefits</h2>
+            </div>
+
+            <div class="benefit-grid">
+                <article class="feature-card">
+                    <div class="feature-icon"><i class="fa-solid fa-truck-fast"></i></div>
+                    <h3>Free Delivery</h3>
+                    <p>Fast shipping on orders above the minimum threshold.</p>
+                </article>
+                <article class="feature-card">
+                    <div class="feature-icon"><i class="fa-solid fa-lock"></i></div>
+                    <h3>Secure Payment</h3>
+                    <p>Protected checkout with trusted payment methods.</p>
+                </article>
+                <article class="feature-card">
+                    <div class="feature-icon"><i class="fa-solid fa-rotate-left"></i></div>
+                    <h3>Easy Returns</h3>
+                    <p>Simple returns and exchanges for a stress-free experience.</p>
+                </article>
+                <article class="feature-card">
+                    <div class="feature-icon"><i class="fa-solid fa-headset"></i></div>
+                    <h3>24/7 Customer Support</h3>
+                    <p>Reach our team anytime for product or order support.</p>
+                </article>
+            </div>
+        </section>
+
+        <!-- Newsletter -->
+        <section class="newsletter-section" aria-labelledby="newsletter-title">
+            <div class="newsletter-card">
+                <div>
+                    <p class="eyebrow">Stay Updated</p>
+                    <h2 id="newsletter-title">Subscribe to our newsletter</h2>
+                    <p>Get first access to new arrivals, exclusive offers, and trend updates.</p>
+                </div>
+                <form class="newsletter-form">
+                    <input type="email" placeholder="Your email address" />
+                    <button type="submit" class="btn btn-primary">Subscribe</button>
+                </form>
+            </div>
+        </section>
+    </main>
+
+    <footer class="site-footer">
+        <div class="footer-top">
+            <div>
+                <h3>Alaha Fashion Deals</h3>
+                <p>Modern elegance for women, children, and every everyday moment.</p>
+                <div class="social-links" aria-label="Social media links">
+                    <a href="#" aria-label="Facebook"><i class="fa-brands fa-facebook-f"></i></a>
+                    <a href="#" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
+                    <a href="#" aria-label="TikTok"><i class="fa-brands fa-tiktok"></i></a>
+                    <a href="#" aria-label="X"><i class="fa-brands fa-x-twitter"></i></a>
+                    <a href="#" aria-label="WhatsApp"><i class="fa-brands fa-whatsapp"></i></a>
+                </div>
+            </div>
+
+            <div>
+                <h3>Quick Links</h3>
+                <ul class="footer-links">
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="about.html">About</a></li>
+                    <li><a href="products.html">Products</a></li>
+                    <li><a href="contact.html">Contact</a></li>
+                </ul>
+            </div>
+
+            <div>
+                <h3>Customer Service</h3>
+                <ul class="footer-links">
+                    <li><a href="#">Shipping & Delivery</a></li>
+                    <li><a href="#">Returns & Exchanges</a></li>
+                    <li><a href="#">Privacy Policy</a></li>
+                    <li><a href="#">FAQ</a></li>
+                </ul>
+            </div>
+
+            <div>
+                <h3>Contact</h3>
+                <ul class="footer-links">
+                    <li>Email: info@alahafashion.com</li>
+                    <li>Phone: +233 57 367 7736</li>
+                    <li>Accra, Ghana</li>
+                </ul>
+            </div>
+        </div>
+
+        <div class="footer-bottom">
+            <p>&copy; 2026 Alaha Fashion Deals. All Rights Reserved.</p>
+        </div>
+    </footer>
+</body>
+
+</html>
